@@ -35,3 +35,9 @@ Cream canvas, serif display at regular weight, cream feature cards, dark band, c
 - **Slogan policy:** only the client's own words from Instagram. Real bio slogan verbatim: "Ajudo-te a compreender o passado, ter paz com o futuro e a viver o presente".
 - Section titles are plain labels (Áreas, Como funciona, Horário & morada) — no invented taglines.
 - Motion unchanged: calm GSAP reveals, no bounce/spin, off under reduced motion (`?motion` to preview).
+
+## v4 (20 dez 2026) — Instagram colours, current
+- **Palette (from @martaleitao.psicologa):** teal #1F6466 / #163F41 (her quote text) · rosewood #9D594E (highlight cover) · peach #E8B3A3 and sage tints on dark · white. Replaces petrol + terracotta orange.
+- Typography, layout and slogan policy unchanged from v3.
+- **SEO (googleopt):** canonical, Open Graph complete, JSON-LD (only confirmed facts), `sitemap.xml`, `robots.txt`, width/height on every image. `noindex` is ON while the client hasn't approved the prototype — remove it at launch.
+- **60fps:** no backdrop blur on sticky/fixed bars; motion.js v6 (rAF nav, diffed word reveal, force3D, scrub .4 parallax, layers released after reveals).
