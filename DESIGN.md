@@ -41,3 +41,6 @@ Cream canvas, serif display at regular weight, cream feature cards, dark band, c
 - Typography, layout and slogan policy unchanged from v3.
 - **SEO (googleopt):** canonical, Open Graph complete, JSON-LD (only confirmed facts), `sitemap.xml`, `robots.txt`, width/height on every image. `noindex` is ON while the client hasn't approved the prototype — remove it at launch.
 - **60fps:** no backdrop blur on sticky/fixed bars; motion.js v6 (rAF nav, diffed word reveal, force3D, scrub .4 parallax, layers released after reveals).
+
+## v5 (22 dez 2026)
+Current design. One clean stylesheet; same teal, rosewood #9D594E, Cormorant and signature script. Her slogan sits over a full-bleed sea; Passado, Presente and Futuro are three bands from dark teal to white. Signature motion: each word settles as its band arrives, once.
