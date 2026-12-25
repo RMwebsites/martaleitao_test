@@ -44,3 +44,6 @@ Cream canvas, serif display at regular weight, cream feature cards, dark band, c
 
 ## v5 (22 dez 2026)
 Current design. One clean stylesheet; same teal, rosewood #9D594E, Cormorant and signature script. Her slogan sits over a full-bleed sea; Passado, Presente and Futuro are three bands from dark teal to white. Signature motion: each word settles as its band arrives, once.
+
+## Instagram match (25 Dec 2026), current
+Headline: added the missing "a" in "a ter paz com o futuro". Design unchanged.
